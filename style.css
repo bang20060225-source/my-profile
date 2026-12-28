@@ -2,11 +2,20 @@ body {
   background-color: #faf7ea;
   font-family: "Hi Melody", cursive; 
   /*폰트는 구글 폰트에서 가져오기*/
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+h1 {
+    font-size: 70px;
+    color: rgb(0, 80, 0);
 }
 h2 {
-  color: rgb(0, 80, 0);
+    font-size: 30px;
+    color: rgb(0, 80, 0);
 }
 p{
+    font-size: 30px;
     color: #7a8073;
 }
 hr {
@@ -15,17 +24,33 @@ hr {
   background-color: rgb(0, 80, 0);
 }
 .big {
-  width: 70%;
+  width: 60%;
 }
 
 .small {
   width: 40%;
 }
 
+.side {
+  width: 30%;
+}
+
+.left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
 .tilt-left {        /*사진 돌리기 시계반대방향*/
   transform: rotate(-5deg);
 }
 .tilt-right {       /*사진 돌리기 시계방향*/
   transform: rotate(5deg);
+}
+
+#cat {
+  font-size: 80px;
+  cursor: pointer;
 }
 
